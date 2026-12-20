@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "site": "https://cameron.teamfox.cloud",
+    "email": "cameron@teamfox.cloud",
+    "title": "Cameron Todd Fox — Program Leader & Product Owner",
+    "description": "Cameron Todd Fox is a program leader and product owner at Uber who builds internal platforms and AI agents. Case studies, experience and résumé.",
+    "pdf": "Cameron-Todd-Fox-Resume.pdf",
+    "pdf_title": "Cameron Todd Fox — Résumé",
+    "name": "Cameron Todd Fox",
+    "job_title": "Global Strategy and Transformation Program Specialist",
+    "employer": "Uber",
+    "locality": "Chicago",
+    "region": "IL",
+    "country": "US",
+    "alma_mater": "University of Alabama",
+    "linkedin_url": "https://www.linkedin.com/in/camerontoddfox/",
+    "github_url": "https://github.com/hermes-the-chat-bot"
+  },
+  "nav": [
+    "Work",
+    "Experience",
+    "Approach",
+    "About",
+    "Contact"
+  ],
+  "hero": {
+    "first": "Cameron",
+    "last": "Fox",
+    "role": "Program leader & product owner",
+    "meta": "Chicago, IL · Uber",
+    "intro": "I build tools for the people who run global teams. At Uber, that’s meant everything from an AI assistant for managers to a marketplace for short-term assignments.",
+    "explore": "Explore my work",
+    "resume_label": "Résumé (PDF)"
+  },
+  "work": {
+    "heading": "Selected work",
+    "kicker": "Product & AI / 2025–26",
+    "indie_prefix": "Independent work ·",
+    "indie_link_text": "MAP Advisor on GitHub",
+    "indie_url": "https://github.com/hermes-the-chat-bot/map-advisor"
+  },
+  "cases": [
+    {
+      "type": "Uber · Live pilot",
+      "title": "Talent marketplace",
+      "desc": "A way to find and manage short-term assignments across four regions.",
+      "problem": "Every assignment, from posting through approval, offer and offboarding, needed one process across four regions.",
+      "role": "I owned the requirements and built the application with AI coding tools. I mapped approvals, offers and offboarding, including forms and notifications in Spanish, Portuguese and Japanese.",
+      "outcome": "In the December 2026 pilot, 54 testers took part. Six postings drew 29 applications in the first week.",
+      "color": "#ecd5b4",
+      "art": "<path d=\"M-10 85H34Q58 85 58 56T82 27H177M-10 102H42Q75 102 75 69T106 44H174M-10 68H18Q41 68 41 39T69 10H174\" stroke=\"#b74119\" stroke-width=\"9\"/><circle cx=\"58\" cy=\"56\" r=\"10\" fill=\"#19393d\"/><circle cx=\"117\" cy=\"27\" r=\"10\" fill=\"#19393d\"/>"
+    },
+    {
+      "type": "Uber · Production",
+      "title": "Multi-agent AI workbench",
+      "desc": "Answers managers’ questions about performance reviews and drafts feedback.",
+      "problem": "A manager might ask for a deadline and help writing feedback in one message. Routing the whole request to a writing assistant could produce the wrong date.",
+      "role": "I designed and launched it in four phases, from prototype to production. I made the central agent responsible for dates and sent writing tasks to specialists. Drafts required manager review.",
+      "outcome": "Testing exposed routing loops and ambiguous questions. I refined the instructions over 17 iterations. Managers rated the workbench 4.1 out of 5 in user acceptance testing.",
+      "color": "#214348",
+      "art": "<g stroke=\"#bcd1c3\" stroke-width=\"2\"><path d=\"M25 20L80 50L136 20M25 80L80 50L136 80M80 0V100\"/><circle cx=\"80\" cy=\"50\" r=\"31\"/><circle fill=\"#ed7941\" cx=\"80\" cy=\"50\" r=\"13\"/></g><g fill=\"#fff1cd\"><circle cx=\"25\" cy=\"20\" r=\"7\"/><circle cx=\"136\" cy=\"20\" r=\"7\"/><circle cx=\"25\" cy=\"80\" r=\"7\"/><circle cx=\"136\" cy=\"80\" r=\"7\"/></g>"
+    },
+    {
+      "type": "Uber · Preview",
+      "title": "Peer recognition",
+      "desc": "How do you test whether an AI reviewer scores nominations consistently against a rubric?",
+      "problem": "A new recognition program needed a consistent way to assess the quality of submissions.",
+      "role": "I designed the research, synthesized regional feedback and built the first level of the program. I approved an AI-proposed evaluation in which rotating pairs of colleagues score 200 real examples after calibration.",
+      "outcome": "The preview opened in December 2026. Results of the evaluation are pending; the design sets a pass mark in advance.",
+      "color": "#bc4922",
+      "art": "<g stroke=\"#fce5ba\" stroke-width=\"3\"><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(0 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(13 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(26 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(39 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(52 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(65 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(78 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(91 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(104 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(117 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(130 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(143 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(156 80 50)\"/><ellipse cx=\"80\" cy=\"50\" rx=\"55\" ry=\"15\" transform=\"rotate(169 80 50)\"/></g>"
+    },
+    {
+      "type": "Uber · Production",
+      "title": "Recognition portal",
+      "desc": "One place for managers to check allocations, eligibility and timelines.",
+      "problem": "Managers had to consult separate spreadsheets to answer basic questions about recognition.",
+      "role": "I led the portal project, built the data views and tested whether each manager could see only their team. We checked results against source data as reporting lines changed.",
+      "outcome": "I recruited 10–15 managers for one week of usability testing. After fixes, I led global launch communications and made an onboarding video. The team received fewer manual eligibility and status questions.",
+      "color": "#b4cac0",
+      "art": "<path stroke=\"#224346\" stroke-width=\"9\" d=\"M25 100V59A55 55 0 0 1 135 59V100M42 100V59A38 38 0 0 1 118 59V100M59 100V59A21 21 0 0 1 101 59V100\"/><circle cx=\"80\" cy=\"68\" r=\"12\" fill=\"#b7421c\"/>"
+    }
+  ],
+  "experience": {
+    "heading": "Experience"
+  },
+  "roles": [
+    {
+      "time": "2026–Present",
+      "org": "Uber · Strategy & transformation",
+      "description": "Global Strategy and Transformation Program Specialist since April 2026. I own the short-term assignment platform and led research for a new peer-recognition program."
+    },
+    {
+      "time": "2023–2026",
+      "org": "Uber · Global recognition",
+      "description": "As Global Recognition Program Specialist, I ran three programs serving about 6,000 support specialists, modeled budgets and automated notifications that cut support outreach 80% year over year. I built a catalog of AI agents with workflows for managers and program teams. By December 2026, the catalog included 14 certified AI agents."
+    },
+    {
+      "time": "2021–2023",
+      "org": "Uber · Communications & content",
+      "description": "As Communications & Content Specialist, I led employee communications and localization. During a three-month rotation as Global Content Project Manager, I managed content for safety, identity and vehicle teams."
+    },
+    {
+      "time": "2019–2021",
+      "org": "Uber · Content coordination",
+      "description": "As Content Coordinator, I launched the first sales-enablement knowledge base for a marketplace and wrote help content."
+    },
+    {
+      "time": "2016–2019",
+      "org": "Uber · Investigator & executive relations",
+      "description": "As Accessibility & Discrimination Investigator, I investigated discrimination claims and supported riders and partners with disabilities. As Executive Community Relations Senior Specialist, I handled sensitive cases with Communications, Trust and Safety, Insurance and Legal leaders."
+    },
+    {
+      "time": "2010–2015",
+      "org": "Apple · AppleCare",
+      "description": "I progressed from Advisor to Senior Advisor in Austin, resolving complex support issues and helping test internal tools."
+    }
+  ],
+  "approach": {
+    "heading": "How I work",
+    "items": [
+      {
+        "heading": "Define the decision.",
+        "body": "Before building the marketplace, I compared platforms against the work managers and applicants needed to do. Could we control what each person saw? Could we reach them at the right step?"
+      },
+      {
+        "heading": "Test where judgment matters.",
+        "body": "For an AI scoring system, the most useful examples are often the ones people disagree on. So the evaluation gives extra weight to borderline cases."
+      },
+      {
+        "heading": "Keep release decisions human.",
+        "body": "I use AI to write code and a second model to review changes. I set the requirements, decide what the tests need to cover and sign off before a release."
+      }
+    ]
+  },
+  "about": {
+    "heading": "About me",
+    "paragraphs": [
+      "I’m Cameron Todd Fox, based in Chicago. I studied anthropology and Italian at the University of Alabama. I spent my first years at Apple and Uber helping people through complicated situations, including accessibility and discrimination cases at Uber.",
+      "Later I wrote the guidance people used, ran the programs behind it and started building the tools myself. I also led Able at Uber, first regionally and then globally.",
+      "I’m interested in AI product management roles where I can stay close to users from discovery through launch."
+    ]
+  },
+  "footer": {
+    "heading": "Get in touch",
+    "linkedin_label": "LinkedIn",
+    "github_label": "GitHub",
+    "top_label": "Back to top"
+  },
+  "sources": {
+    "independent": {"references": ["Owner-approved published baseline (published-baseline:baseline/site.js and baseline/index.html): independent MAP Advisor project and GitHub profile, not Uber employment claims. Public contact links carried forward from the published page."]},
+    "resume": {
+      "sha256": "35c744d767715e2439cdcdc2e32ffe85ac59b54026966466e51fb76e2a08b0e5",
+      "references": [
+        "Professional Summary; Experience roles and dates; Skills; Education; Awards",
+        "support outreach reduction, role titles, AI-proposed evaluation and pending results"
+      ]
+    },
+    "portfolio": {
+      "sha256": "7904e31096e422ba199c6439f946128e46c20912695c34ce62e49078cd54c430",
+      "references": [
+        "Featured Project 2: UAT recruitment of 10–15 managers for one week",
+        "Featured Project 1: workbench UAT rating and 17 tracked iterations"
+      ]
+    }
+  }
+}
